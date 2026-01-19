@@ -1,5 +1,7 @@
 # ANDS — Athena Noesis Decimal System (Standard + Reference Tools)
 
+**Current Version:** `3.0.0-dev` (Strategic Tier)
+
 ANDS is a conservative, auditable classification framework for AI systems across **five axes**:
 
 **C**ognition • **A**uthority • **M**emory • **G**overnance • **R**isk
